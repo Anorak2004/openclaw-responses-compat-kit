@@ -1,0 +1,18 @@
+{
+  "id": "responses-compat",
+  "name": "Responses Compat Proxy",
+  "description": "Local proxy to enforce store=true and sanitize incompatible Responses item IDs",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": true,
+    "properties": {
+      "listenHost": { "type": "string" },
+      "listenPort": { "type": "number" },
+      "upstreamBaseUrl": { "type": "string" },
+      "forceStore": { "type": "boolean" },
+      "stripIds": { "type": "boolean" },
+      "dropItemReferences": { "type": "boolean" },
+      "debugLog": { "type": "boolean" }
+    }
+  }
+}
